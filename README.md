@@ -4,7 +4,7 @@
 
 **Age-depth modelling for sediment cores, in your web browser.**
 
-![DepthChron](https://storeassets.im-cdn.com/media-manager/1302352/4849f6647b39466da2313c011d3d7b88_DepthChron_Free_cover_1024.jpg)
+![DepthChron](DepthChron_cover.jpg)
 
 DepthChron is uniquely designed for ease of use: it needs no coding, runs offline in a browser, takes mixed methods in one table and writes the methods paragraph.
 
